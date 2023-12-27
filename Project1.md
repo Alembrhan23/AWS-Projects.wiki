@@ -1,0 +1,1 @@
+Developing simple java spring boot api application and deploying to AWS EC2
